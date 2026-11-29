@@ -49,6 +49,17 @@ function listo_register_abilities() {
 			},
 		) )
 	);
+
+	wp_register_ability(
+		'listo/get-telephone-country-codes',
+		listo_get_ability_args( array(
+			'label' => __( 'Get Telephone Country Code Mapping', 'listo' ),
+			'description' => __( "Returns a mapping table of country calling codes based on E.164. The key is the country's ISO 3166 Alpha-3 code; the value is the calling code, respectively.", 'listo' ),
+			'execute_callback' => static function ( $options ) {
+				return listo( 'telephone_country_codes', $options );
+			},
+		) )
+	);
 }
 
 function listo_get_ability_args( $args = array() ): array {
