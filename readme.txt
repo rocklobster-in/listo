@@ -35,6 +35,11 @@ Listo is a simple plugin that supplies other plugins and themes with [commonly u
 
 == Changelog ==
 
+= 2.0.0 =
+
+* Supports Abilities API.
+* Exits if accessed directly.
+
 = 1.9.1 =
 
 * Changes the author name to Rock Lobster Inc. (a Japan-based company that the original author, Takayuki Miyoshi, owns)
