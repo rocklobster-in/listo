@@ -324,6 +324,17 @@ function listo_register_abilities() {
 			},
 		) )
 	);
+
+	wp_register_ability(
+		'listo/get-currencies',
+		listo_get_ability_args( array(
+			'label' => __( 'Get Currencies List', 'listo' ),
+			'description' => __( "Returns a list of currencies based on the ISO 4217 standard.", 'listo' ),
+			'execute_callback' => static function ( $options ) {
+				return listo( 'currencies', $options );
+			},
+		) )
+	);
 }
 
 function listo_get_ability_args( $args = array() ): array {
