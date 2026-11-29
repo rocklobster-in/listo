@@ -60,6 +60,17 @@ function listo_register_abilities() {
 			},
 		) )
 	);
+
+	wp_register_ability(
+		'listo/get-ar-subdivisions',
+		listo_get_ability_args( array(
+			'label' => __( 'Get Argentina Subdivisions List', 'listo' ),
+			'description' => __( "Returns a list of subdivisions of Argentina based on the ISO 3166-2:AR standard.", 'listo' ),
+			'execute_callback' => static function ( $options ) {
+				return listo( 'ar_subdivisions', $options );
+			},
+		) )
+	);
 }
 
 function listo_get_ability_args( $args = array() ): array {
