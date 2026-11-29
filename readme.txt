@@ -4,10 +4,10 @@ Tags: list, countries, subdivisions, states, currencies
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://contactform7.com/donate/
-Stable tag: 1.9
+Stable tag: 1.9.1
 Requires at least: 7.1
 Requires PHP: 8.3
-Tested up to: 7.1
+Tested up to: 7.2
 
 Listo supplies commonly used lists.
 
@@ -34,6 +34,11 @@ Listo is a simple plugin that supplies other plugins and themes with [commonly u
 1. Activate the plugin through the 'Plugins' menu in WordPress.
 
 == Changelog ==
+
+= 2.0.0 =
+
+* Supports Abilities API.
+* Exits if accessed directly.
 
 = 1.9.1 =
 
