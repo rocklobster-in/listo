@@ -71,6 +71,17 @@ function listo_register_abilities() {
 			},
 		) )
 	);
+
+	wp_register_ability(
+		'listo/get-bo-subdivisions',
+		listo_get_ability_args( array(
+			'label' => __( 'Get Bolivia Subdivisions List', 'listo' ),
+			'description' => __( "Returns a list of subdivisions of Bolivia based on the ISO 3166-2:BO standard.", 'listo' ),
+			'execute_callback' => static function ( $options ) {
+				return listo( 'bo_subdivisions', $options );
+			},
+		) )
+	);
 }
 
 function listo_get_ability_args( $args = array() ): array {
