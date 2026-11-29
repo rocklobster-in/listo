@@ -335,6 +335,17 @@ function listo_register_abilities() {
 			},
 		) )
 	);
+
+	wp_register_ability(
+		'listo/get-time-zones',
+		listo_get_ability_args( array(
+			'label' => __( 'Get Time Zones List', 'listo' ),
+			'description' => __( "Returns a list of time zones (UTC offsets).", 'listo' ),
+			'execute_callback' => static function ( $options ) {
+				return listo( 'time_zones', $options );
+			},
+		) )
+	);
 }
 
 function listo_get_ability_args( $args = array() ): array {
